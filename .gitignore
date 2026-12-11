@@ -11,3 +11,4 @@ wheels/
 
 # Ensure logs don't get committed to repository
 game_state.jsonl
+game_events.jsonl
